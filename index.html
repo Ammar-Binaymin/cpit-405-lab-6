@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VoteHub - Share Your Opinion</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-animation">
+        <div class="circle circle-1"></div>
+        <div class="circle circle-2"></div>
+        <div class="circle circle-3"></div>
+    </div>
+    
+    <div class="container">
+        <header class="header">
+            <div class="logo">
+                <span class="logo-icon">🗳️</span>
+                <h1>VoteHub</h1>
+            </div>
+            <p class="subtitle">Your opinion matters!</p>
+        </header>
+        
+        <main>
+            <div class="hero-section">
+                <h2 class="main-title">What's Your Take?</h2>
+                <p class="description">Cast your vote and join the conversation</p>
+            </div>
+            
+            <div class="voting-card">
+                <div class="card-glow"></div>
+                <div class="buttons-container">
+                    <button id="likeBtn" class="vote-btn like-btn">
+                        <div class="btn-content">
+                            <span class="emoji">👍</span>
+                            <span class="label">Like</span>
+                            <span id="likeCount" class="count">42</span>
+                        </div>
+                        <div class="ripple"></div>
+                    </button>
+                    
+                    <div class="divider">
+                        <span class="vs-text">VS</span>
+                    </div>
+                    
+                    <button id="dislikeBtn" class="vote-btn dislike-btn">
+                        <div class="btn-content">
+                            <span class="emoji">👎</span>
+                            <span class="label">Dislike</span>
+                            <span id="dislikeCount" class="count">13</span>
+                        </div>
+                        <div class="ripple"></div>
+                    </button>
+                </div>
+                
+                <div class="vote-stats">
+                    <div class="progress-bar">
+                        <div id="likeProgress" class="progress-fill like-progress"></div>
+                    </div>
+                    <p class="stats-text"><span id="totalVotes">55</span> total votes</p>
+                </div>
+            </div>
+            
+            <div class="comments-section">
+                <div class="section-header">
+                    <h3>💬 Community Thoughts</h3>
+                    <span id="commentCount" class="comment-badge">0</span>
+                </div>
+                
+                <div class="comment-input-wrapper">
+                    <textarea id="commentInput" placeholder="Share your thoughts with the community..." rows="4"></textarea>
+                    <div class="input-footer">
+                        <span class="char-count"><span id="charCount">0</span>/500</span>
+                        <div class="action-buttons">
+                            <button id="clearBtn" class="btn btn-clear">
+                                <span>✕</span> Clear
+                            </button>
+                            <button id="submitBtn" class="btn btn-submit">
+                                <span>✓</span> Post Comment
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div id="commentsDisplay" class="comments-display"></div>
+                
+                <div class="reset-section">
+                    <button id="resetBtn" class="btn btn-reset">
+                        <span>🔄</span> Reset Everything
+                    </button>
+                </div>
+            </div>
+        </main>
+        
+        <footer class="footer">
+            <p>Lab 6 - JavaScript & Cookies | Built with ❤️</p>
+        </footer>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
+
